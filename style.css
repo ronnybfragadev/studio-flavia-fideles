@@ -1,0 +1,149 @@
+/* ============================================================
+   style.css — visual do site do Studio Flavia Fideles
+   Tarefa de 11/12: ler bloco por bloco e mudar 1 coisa por vez.
+   Cores abaixo sao ponto de partida. Se a Flavia tiver cor
+   oficial, trocar so as variaveis em :root.
+   ============================================================ */
+
+:root {
+  --fundo: #fff8f6;
+  --texto: #2b2126;
+  --destaque: #b76e79;
+  --destaque-escuro: #96525e;
+  --cartao: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px 20px;
+  background: var(--cartao);
+  border-bottom: 1px solid #ead9dc;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+nav a {
+  margin-left: 14px;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.botao {
+  display: inline-block;
+  background: var(--destaque);
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 24px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.botao:hover {
+  background: var(--destaque-escuro);
+}
+
+.botao.grande {
+  font-size: 1.1rem;
+  padding: 14px 28px;
+}
+
+.hero {
+  text-align: center;
+  padding: 64px 20px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.hero .info {
+  margin-top: 16px;
+}
+
+section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* Grade de servicos: 1 coluna no celular, varias no PC */
+.grade {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 700px) {
+  .grade {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  background: var(--cartao);
+  border: 1px solid #ead9dc;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.card .meta {
+  color: #7a5a61;
+  margin-top: 8px;
+}
+
+.card .preco {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-top: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 28px 20px;
+  background: var(--cartao);
+  border-top: 1px solid #ead9dc;
+}
+
+footer a {
+  color: var(--destaque-escuro);
+}
+
+/* Botao flutuante: fixo no canto inferior no celular */
+.whats-flutuante {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  background: var(--destaque);
+  color: #ffffff;
+  padding: 12px 18px;
+  border-radius: 28px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
