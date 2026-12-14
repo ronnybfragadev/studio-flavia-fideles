@@ -147,3 +147,19 @@ footer a {
   font-weight: bold;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
+
+.galeria-grade {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.galeria-grade img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+@media (min-width: 700px) {
+  .galeria-grade { grid-template-columns: repeat(3, 1fr); }
+}
